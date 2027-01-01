@@ -584,7 +584,7 @@ requires-dist = [
     { name = "pandas", specifier = "~=3.1.1" },
     { name = "passlib", specifier = "~=1.9.5" },
     { name = "phonenumbers", specifier = "~=9.0.44" },
-    { name = "postmarker", specifier = "~=1.0.0" },
+    { name = "postmarker", specifier = "~=4.0.4" },
     { name = "psycopg2-binary", specifier = "~=2.9.13" },
     { name = "pydantic", extras = ["email"], specifier = "~=2.14.4" },
     { name = "pydantic-extra-types", specifier = "~=2.11.1" },
@@ -867,14 +867,14 @@ wheels = [
 
 [[package]]
 name = "postmarker"
-version = "1.0"
+version = "4.0.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/51/79/a527c6e91bc1c6980bc779b83249f59bf1cba8b259147c799934297cc7a8/postmarker-1.0.tar.gz", hash = "sha256:e735303fdf8ede667a1c6e64a95a96e97f0dabbeca726d0ae1f066bdd799fe34", size = 21627, upload-time = "2022-01-15T14:11:24.201Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/08/5c/1863df42324524e20b3d39c6071af73134de6e6e36cd412c27d9f50bd6ea/postmarker-4.0.4.tar.gz", hash = "sha256:e08dde1124f18887f3131b156caacd0a52b40ec29e474c6820945672f68dab1e", size = 86895, upload-time = "2026-12-27T11:30:15.445Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a1/4b/045369491569fda223d2e0bc821534de14278dd4facdb386405ea17b9d80/postmarker-1.0-py3-none-any.whl", hash = "sha256:0fa49f236c7193650896cbf31bbfac34043e352574c6c7e3e2ad2b954704f064", size = 24134, upload-time = "2022-01-15T14:11:22.732Z" },
+    { url = "https://files.pythonhosted.org/packages/1e/1e/41d325ad315ab90c47483bf7e8fde3c0aef96f9e936e7cc01b34104a1a6f/postmarker-4.0.4-py3-none-any.whl", hash = "sha256:946739d9dcb69c1b4bab8a40e5bb937530f864879cd0e95ea79f28e6341f7d6c", size = 40166, upload-time = "2026-12-27T11:30:14.32Z" },
 ]
 
 [[package]]
