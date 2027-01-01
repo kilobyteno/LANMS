@@ -22,7 +22,7 @@ dependencies = [
     "python-dotenv~=1.2.4",
     "tunsberg~=0.3.0",
     "phonenumbers~=9.0.44",
-    "postmarker~=1.0.0",
+    "postmarker~=4.0.4",
     "uuid6~=2025.0.1",
 ]
 
